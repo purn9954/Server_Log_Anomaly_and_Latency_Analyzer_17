@@ -2,6 +2,16 @@
 
 A simple Python tool to analyze server access logs, compute latency statistics, calculate HTTP error rates, and detect latency anomalies using pure Python math and statistics functions (without external math libraries).
 
+## Team Details
+
+**Project Title:** Server Log Anomaly and Latency Analyzer
+
+| Member | Name | Roll No. | Enrollment No. | Class / Division |
+| :--- | :--- | :--- | :--- | :--- |
+| Team Member 1 | VADODARIYA PURN DINESHBHAI | 83 | 267181 | DA/CSE |
+| Team Member 2 | VADHER YASHKUMAR UTTAMBHAI | 82 | 267180 | DA/CSE |
+| Team Member 3 | THAKOR PIYUSH VIKRAMSINH | 81 | 267179 | DA/CSE |
+
 ## Features
 
 - Parses timestamp, URL path, HTTP status code, and response latency from access logs
@@ -50,3 +60,4 @@ To regenerate the sample log dataset (optional):
 pip install faker
 python3 dataset/1.py
 ```
+
