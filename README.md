@@ -46,9 +46,5 @@ cd dataset
 python3 ../main.py
 ```
 
-When prompted, enter the number of log lines to analyze (for example, `100`):
-
-```text
-Enter number of log lines to analyze (e.g., 100): 100
-```
+When the program runs, it prompts for user input to specify how many log lines to analyze (enter any positive whole number).
 
