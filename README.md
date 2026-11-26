@@ -31,7 +31,7 @@ A simple Python tool to analyze server access logs, compute latency statistics, 
 - `main.py` — Entry point that prompts for the number of log lines to analyze, loads logs from `access.log`, and prints the summary, anomalies, and moving averages.
 - `anlyze.py` — Pure Python statistics module (`bubble_sort`, `calc_mean`, `calc_std_dev`, `get_sqrt`, `calc_percentile`, `calc_iqr_upper_bound`, `calc_z_score`, `calc_moving_average`, `calc_error_rate`, `get_length`, `get_abs`).
 - `dataset/access.log` — Sample server access log dataset (1,000 log lines).
-- `docu/` — Supporting project documentation (`ne.odt`, `numerical_example.pdf`).
+- `docs/` — Supporting project documentation (`ne.odt`, `numerical_example.pdf`).
 
 ## Requirements
 
