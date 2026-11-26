@@ -8,9 +8,9 @@ A simple Python tool to analyze server access logs, compute latency statistics, 
 
 | Member | Name | Roll No. | Enrollment No. | Class / Division |
 | :--- | :--- | :--- | :--- | :--- |
-| Team Member 1 | VADODARIYA PURN DINESHBHAI | 83 | 267181 | DA/CSE |
-| Team Member 2 | VADHER YASHKUMAR UTTAMBHAI | 82 | 267180 | DA/CSE |
-| Team Member 3 | THAKOR PIYUSH VIKRAMSINH | 81 | 267179 | DA/CSE |
+| Team Member 1 | VADODARIYA PURN DINESHBHAI | 81 | 2601442081 | DA/CSE |
+| Team Member 2 | VADHER YASHKUMAR UTTAMBHAI | 80 | 2601442080 | DA/CSE |
+| Team Member 3 | THAKOR PIYUSH VIKRAMSINH | 79 | 2601442079 | DA/CSE |
 
 ## Features
 
