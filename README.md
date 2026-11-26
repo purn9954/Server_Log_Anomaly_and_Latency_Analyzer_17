@@ -30,14 +30,12 @@ A simple Python tool to analyze server access logs, compute latency statistics, 
 
 - `main.py` — Entry point that prompts for the number of log lines to analyze, loads logs from `access.log`, and prints the summary, anomalies, and moving averages.
 - `anlyze.py` — Pure Python statistics module (`bubble_sort`, `calc_mean`, `calc_std_dev`, `get_sqrt`, `calc_percentile`, `calc_iqr_upper_bound`, `calc_z_score`, `calc_moving_average`, `calc_error_rate`, `get_length`, `get_abs`).
-- `dataset/access.log` — Sample dataset containing 1,000 generated server access log lines.
-- `dataset/1.py` — Script to generate synthetic `access.log` data (requires `faker`).
+- `dataset/access.log` — Sample server access log dataset (1,000 log lines).
 - `docu/` — Supporting project documentation (`ne.odt`, `numerical_example.pdf`).
 
 ## Requirements
 
-- Python 3.x (for `main.py` and `anlyze.py`, no third-party packages required)
-- `faker` (only needed if you want to regenerate `dataset/access.log` using `dataset/1.py`)
+- Python 3.x (no third-party packages required)
 
 ## How to Run
 
@@ -52,12 +50,5 @@ When prompted, enter the number of log lines to analyze (for example, `100`):
 
 ```text
 Enter number of log lines to analyze (e.g., 100): 100
-```
-
-To regenerate the sample log dataset (optional):
-
-```bash
-pip install faker
-python3 dataset/1.py
 ```
 
